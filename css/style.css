@@ -15,11 +15,59 @@ text-align: center;
 }
 
 .pin {
-postion-absoulute;
-top-150px;
+position: absoulute;
+top: 150px;
 left: 45%;
 color:#fff;
 
 }
 
+.lines::after  {
+    content: '';
+    display: block;
+    width: 158px;
+    height: 2px;
+    right: 13%;
+    background: #ddd;
+    position: absolute;
+    top: -220px;
+    transform: rotate(240deg);
+}
 
+.banner:hover {
+    transform: rotate(-10deg);
+}
+
+.banner img {
+    width: 80px;
+    position: absolute;
+    right: -35px;
+    top: -50px;
+    transform: rotate(30deg);
+}
+
+p {
+     font-family: "Mountains of Christmas", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+     font-family: "Ballet", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.closed h1 {
+    background-color: #ccc;
+    width: 300px;
+    padding: 5px 0;
+    margin-bottom: 18px;
+    font-family: "Mountains of Christmas", serif;
+}
+
+
+.closed p{ 
+ font-size: 15px;
+}
